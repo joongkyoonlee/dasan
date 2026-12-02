@@ -1,0 +1,136 @@
+{
+  "title": "가상사업본부 영업회의 스타일 검증",
+  "author": "",
+  "font": "맑은 고딕",
+  "brand": {"name": "가상사업본부"},
+  "slides": [
+    {
+      "kind": "cover",
+      "title": "2027년 11월 영업회의",
+      "date": "2027. 11. 23.",
+      "organization": "가상사업본부 · 합성 예시자료",
+      "notes": "이 파일의 조직명, 수치, 일정, 활동은 스킬 검증용 합성 데이터입니다. 원본 제약회사 실적이 아닙니다."
+    },
+    {
+      "kind": "summary",
+      "section": "01",
+      "title": "11월 매출실적 Summary · 합성 데이터",
+      "unit": "억원",
+      "annual_target": 120,
+      "months": [
+        {"label": "1월", "target": 10, "actual": 9.5},
+        {"label": "2월", "target": 10, "actual": 10.2},
+        {"label": "3월", "target": 10, "actual": 11.0},
+        {"label": "4월", "target": 10, "actual": 10.3},
+        {"label": "5월", "target": 10, "actual": 9.8},
+        {"label": "6월", "target": 10, "actual": 10.5},
+        {"label": "7월", "target": 10, "actual": 10.6},
+        {"label": "8월", "target": 10, "actual": 9.2},
+        {"label": "9월", "target": 10, "actual": 10.4},
+        {"label": "10월", "target": 10, "actual": 10.1},
+        {"label": "11월", "target": 10, "actual": 10.4},
+        {"label": "12월", "target": 10, "actual": null}
+      ],
+      "notes": "합성 예시. 12월은 미마감이므로 0이 아닌 null입니다. 월별 합계, 분기 합계, KPI, 복합차트는 같은 데이터에서 계산합니다."
+    },
+    {
+      "kind": "strategy",
+      "section": "02",
+      "title": "11월 영업중점 전략 · 합성 데이터",
+      "goal": "연간 목표: 120억원 · 신규 거래처 확보와 안정적인 공급 체계 운영",
+      "columns": [
+        {"heading": "수탁사업", "target": "50억원", "goal": "신규 계약 확보 및\n기존 거래처 공급 안정화", "items": [
+          {"heading": "신규 계약 검토", "detail": "가상 고객사와 공급 범위 및 계약 조건 협의"},
+          {"heading": "납품 일정 관리", "detail": "생산 부서와 다음 달 출하 계획을 사전 조정"},
+          {"heading": "품목 확대 검토", "detail": "고객 수요를 확인한 뒤 개발 검토 목록 갱신"}
+        ]},
+        {"heading": "원료사업", "target": "30억원", "goal": "공급원 다변화와\n수익성 구조 개선", "items": [
+          {"heading": "공급원 검토", "detail": "대체 공급원의 품질 자료와 납기 조건 확인"},
+          {"heading": "원가 관리", "detail": "환율과 운송비 변동을 반영해 견적 재점검"},
+          {"heading": "수요 확인", "detail": "핵심 고객사의 다음 분기 소요량 사전 조사"}
+        ]},
+        {"heading": "의약사업", "target": "40억원", "goal": "판매관리 고도화와\n핵심 품목 홍보 강화", "items": [
+          {"heading": "채널 분석", "detail": "유통 자료의 누락 항목을 확인하고 보완 요청"},
+          {"heading": "재고 관리", "detail": "회전 기간이 긴 품목의 판매 계획 수립"},
+          {"heading": "홍보 자료 정비", "detail": "승인된 제품 정보에 맞춰 소개 자료 검토"}
+        ]}
+      ]
+    },
+    {
+      "kind": "roadmap",
+      "section": "03",
+      "title": "전략 실행 로드맵 · 합성 데이터",
+      "rows": [
+        {"label": "매출 관리", "detail": "연간 매출 목표 120억원\n기존 거래처 공급 안정화", "tasks": [
+          {"start": 1, "end": 4, "text": "기존 거래처 발주·생산·출하 일정 관리"},
+          {"start": 2, "end": 4, "text": "주요 품목 수요 예측 및 분기별 실적 점검"}
+        ]},
+        {"label": "수익성 개선", "detail": "견적 기준 정비\n공급 조건 검토", "tasks": [
+          {"start": 1, "end": 2, "text": "품목별 원가 구조 점검"},
+          {"start": 3, "end": 4, "text": "공급 조건 협의 및 개선안 적용"}
+        ]},
+        {"label": "신규 품목 확대", "detail": "수요 확인 후 검토\n자료 확보와 일정 관리", "tasks": [
+          {"start": 1, "end": 4, "text": "고객 수요 확인 및 신규 품목 제안"},
+          {"start": 2, "end": 3, "text": "품질 자료 검토"},
+          {"start": 4, "end": 4, "text": "다음 연도 계획 확정"}
+        ]}
+      ]
+    },
+    {
+      "kind": "compare",
+      "section": "04",
+      "title": "11월 실적과 12월 예상 · 합성 데이터",
+      "unit": "억원",
+      "current": {"title": "11월 마감 실적", "rows": [
+        {"label": "수탁", "target": 4.2, "actual": 4.4, "note": "납품 일정 내 출하 완료"},
+        {"label": "원료", "target": 2.5, "actual": 2.3, "note": "일부 발주 시점 조정"},
+        {"label": "의약", "target": 3.3, "actual": 3.7, "note": "주요 품목 판매 확대"}
+      ]},
+      "forecast": {"title": "12월 예상 실적", "rows": [
+        {"label": "수탁", "target": 4.2, "actual": 4.5, "note": "확정 발주 기준 예상"},
+        {"label": "원료", "target": 2.5, "actual": 2.5, "note": "고객사 수요 재확인"},
+        {"label": "의약", "target": 3.3, "actual": 3.5, "note": "채널별 판매 계획 반영"}
+      ]}
+    },
+    {
+      "kind": "review",
+      "section": "05",
+      "title": "실적 리뷰와 실행 계획 · 합성 데이터",
+      "achievements": [
+        "납품 일정 준수: 당월 확정 발주 물량의 출하 완료",
+        "판매 자료 정비: 채널별 현황을 같은 기준으로 비교",
+        "협업 체계 운영: 생산·품질·영업 일정 정례 점검"
+      ],
+      "risks": [
+        "발주 시점 변동: 고객사의 재고 조정으로 일부 일정 변경",
+        "원가 변동: 환율과 운송 조건에 따른 수익성 점검 필요",
+        "자료 누락: 일부 유통 자료의 제출 지연 확인"
+      ],
+      "actions": [
+        {"insight": "납품 일정\n고객 발주와 생산 일정의 변경 사항을 조기에 파악", "action": "주간 일정 점검\n영업·생산 담당자가 변경 사항과 대응 일정을 공유"},
+        {"insight": "원가 관리\n견적과 실제 공급 시점의 비용 차이를 추적", "action": "견적 기준 재점검\n변동 폭이 큰 품목부터 공급 조건을 순차 검토"},
+        {"insight": "판매 자료\n유통 현황 누락으로 채널별 판단이 지연", "action": "자료 수취 일정 관리\n미수취 항목별 담당자와 보완 일정을 명확히 지정"}
+      ]
+    },
+    {
+      "kind": "products",
+      "section": "06",
+      "title": "주요 품목별 연간 현황 · 합성 데이터",
+      "unit": "백만원",
+      "rows": [
+        {"group": "주요품목", "category": "수탁", "name": "가상 품목 A", "target": 1000, "current": 90, "actual": 930, "note": "정상 공급"},
+        {"group": "주요품목", "category": "수탁", "name": "가상 품목 B", "target": 900, "current": 85, "actual": 910, "note": "수요 증가"},
+        {"group": "주요품목", "category": "수탁", "name": "가상 품목 C", "target": 1100, "current": 110, "actual": 1040, "note": "정상 공급"},
+        {"group": "주요품목", "category": "수탁", "name": "가상 품목 D", "target": 1200, "current": 155, "actual": 1250, "note": "추가 발주"},
+        {"group": "주요품목", "category": "원료", "name": "가상 품목 E", "target": 800, "current": 65, "actual": 720, "note": "일정 점검"},
+        {"group": "주요품목", "category": "원료", "name": "가상 품목 F", "target": 850, "current": 70, "actual": 790, "note": "정상 공급"},
+        {"group": "주요품목", "category": "원료", "name": "가상 품목 G", "target": 850, "current": 95, "actual": 910, "note": "수요 증가"},
+        {"group": "주요품목", "category": "의약", "name": "가상 품목 H", "target": 1000, "current": 90, "actual": 970, "note": "정상 판매"},
+        {"group": "주요품목", "category": "의약", "name": "가상 품목 I", "target": 900, "current": 85, "actual": 820, "note": "재고 점검"},
+        {"group": "주요품목", "category": "의약", "name": "가상 품목 J", "target": 1200, "current": 105, "actual": 1050, "note": "채널 점검"},
+        {"group": "주요품목", "category": "의약", "name": "가상 품목 K", "target": 1000, "current": 90, "actual": 980, "note": "정상 판매"},
+        {"group": "기타품목", "category": "기타", "name": "기타 가상 품목", "target": 1200, "current": 0, "actual": 1040, "note": "월별 변동"}
+      ]
+    }
+  ]
+}
